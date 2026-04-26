@@ -1,0 +1,311 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor {
+    width: 80%;
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1,
+h2 {
+    color: #333;
+}
+
+input {
+    padding: 10px;
+    margin: 5px 5px 10px 0;
+    width: 250px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #2d89ef;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1b5fa7;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+a {
+    text-decoration: none;
+    color: #2d89ef;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #2d89ef;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.mensaje {
+    margin: 15px 0;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.mensaje.ok {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.mensaje.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+/* MENÚ */
+p a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #2d89ef;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+/* INPUTS */
+input, select {
+    padding: 10px;
+    margin: 5px 5px 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* BOTONES */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2d89ef;
+    color: white;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+button:hover {
+    background-color: #1b5fa7;
+}
+
+/* TABLAS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #2d89ef;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* MENSAJES */
+.mensaje {
+    margin: 15px 0;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.mensaje.ok {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.mensaje.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* BARRA SUPERIOR */
+.menu-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2d89ef;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+}
+
+.menu-logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.menu-enlaces a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.menu-enlaces a:hover,
+.menu-logo a:hover {
+    text-decoration: underline;
+}
+
+.menu-enlaces a.activo {
+    background-color: white;
+    color: #2d89ef;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+.subtitulo {
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+.panel-inicio {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.tarjeta-inicio {
+    flex: 1;
+    min-width: 280px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.tarjeta-inicio h2 {
+    margin-top: 0;
+    color: #2d89ef;
+}
+
+.boton-enlace {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #2d89ef;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.boton-enlace:hover {
+    background-color: #1b5fa7;
+}
+
+/* Ajustes tabla préstamos */
+#cuerpo-tabla-prestamos td:nth-child(6) {
+    white-space: nowrap;
+    width: 120px;
+}
+
+#cuerpo-tabla-prestamos td:nth-child(8) {
+    white-space: nowrap;
+    width: 190px;
+}
+
+#cuerpo-tabla-prestamos td:nth-child(8) button {
+    margin-bottom: 5px;
+}
+
+.usuario-menu {
+    color: white;
+    font-weight: bold;
+    margin-left: 20px;
+    margin-right: 10px;
+}
+
+.libro-prestado {
+    background-color: #f2f2f2;
+    color: #888;
+}
+
+.tabla-scroll {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla-scroll table {
+    min-width: 1100px;
+}
+
+.prestamo-retrasado {
+    background-color: #ffe5e5;
+    color: #a00000;
+    font-weight: bold;
+}
